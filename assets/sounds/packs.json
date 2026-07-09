@@ -1,0 +1,605 @@
+{
+  "packs": [
+    {
+      "id": "topre",
+      "name": "Topre",
+      "emoji": "🍮",
+      "color": "#8B5CF6",
+      "description": {
+        "en": "The electrocapacitive thock",
+        "fr": "Le thock électrocapacitif"
+      },
+      "sounds": {
+        "down": [
+          "down_1.wav",
+          "down_2.wav",
+          "down_3.wav",
+          "down_4.wav",
+          "down_5.wav"
+        ],
+        "up": [
+          "up_1.wav"
+        ],
+        "space_down": [
+          "space_down_1.wav"
+        ],
+        "space_up": [
+          "space_up_1.wav"
+        ],
+        "enter_down": [
+          "enter_down_1.wav"
+        ],
+        "enter_up": [
+          "enter_up_1.wav"
+        ],
+        "backspace_down": [
+          "backspace_down_1.wav"
+        ],
+        "backspace_up": [
+          "backspace_up_1.wav"
+        ],
+        "mouse_down": [
+          "mouse_down_1.wav"
+        ],
+        "mouse_up": [
+          "mouse_up_1.wav"
+        ]
+      }
+    },
+    {
+      "id": "holypanda",
+      "name": "Holy Panda",
+      "emoji": "🐼",
+      "color": "#10B981",
+      "description": {
+        "en": "Legendary tactile bump",
+        "fr": "La bosse tactile légendaire"
+      },
+      "sounds": {
+        "down": [
+          "down_1.wav",
+          "down_2.wav",
+          "down_3.wav",
+          "down_4.wav",
+          "down_5.wav"
+        ],
+        "up": [
+          "up_1.wav"
+        ],
+        "space_down": [
+          "space_down_1.wav"
+        ],
+        "space_up": [
+          "space_up_1.wav"
+        ],
+        "enter_down": [
+          "enter_down_1.wav"
+        ],
+        "enter_up": [
+          "enter_up_1.wav"
+        ],
+        "backspace_down": [
+          "backspace_down_1.wav"
+        ],
+        "backspace_up": [
+          "backspace_up_1.wav"
+        ],
+        "mouse_down": [
+          "mouse_down_1.wav"
+        ],
+        "mouse_up": [
+          "mouse_up_1.wav"
+        ]
+      }
+    },
+    {
+      "id": "cream",
+      "name": "NK Cream",
+      "emoji": "🍦",
+      "color": "#F59E0B",
+      "description": {
+        "en": "Signature creamy POM",
+        "fr": "Le POM crémeux signature"
+      },
+      "sounds": {
+        "down": [
+          "down_1.wav",
+          "down_2.wav",
+          "down_3.wav",
+          "down_4.wav",
+          "down_5.wav"
+        ],
+        "up": [
+          "up_1.wav"
+        ],
+        "space_down": [
+          "space_down_1.wav"
+        ],
+        "space_up": [
+          "space_up_1.wav"
+        ],
+        "enter_down": [
+          "enter_down_1.wav"
+        ],
+        "enter_up": [
+          "enter_up_1.wav"
+        ],
+        "backspace_down": [
+          "backspace_down_1.wav"
+        ],
+        "backspace_up": [
+          "backspace_up_1.wav"
+        ],
+        "mouse_down": [
+          "mouse_down_1.wav"
+        ],
+        "mouse_up": [
+          "mouse_up_1.wav"
+        ]
+      }
+    },
+    {
+      "id": "alpaca",
+      "name": "Alpaca",
+      "emoji": "🦙",
+      "color": "#EC4899",
+      "description": {
+        "en": "Creamy, thocky linear",
+        "fr": "Linéaire crémeux et thocky"
+      },
+      "sounds": {
+        "down": [
+          "down_1.wav",
+          "down_2.wav",
+          "down_3.wav",
+          "down_4.wav",
+          "down_5.wav"
+        ],
+        "up": [
+          "up_1.wav"
+        ],
+        "space_down": [
+          "space_down_1.wav"
+        ],
+        "space_up": [
+          "space_up_1.wav"
+        ],
+        "enter_down": [
+          "enter_down_1.wav"
+        ],
+        "enter_up": [
+          "enter_up_1.wav"
+        ],
+        "backspace_down": [
+          "backspace_down_1.wav"
+        ],
+        "backspace_up": [
+          "backspace_up_1.wav"
+        ],
+        "mouse_down": [
+          "mouse_down_1.wav"
+        ],
+        "mouse_up": [
+          "mouse_up_1.wav"
+        ]
+      }
+    },
+    {
+      "id": "blackink",
+      "name": "Black Ink",
+      "emoji": "🖋️",
+      "color": "#64748B",
+      "description": {
+        "en": "Deep, silky linear",
+        "fr": "Linéaire profond et soyeux"
+      },
+      "sounds": {
+        "down": [
+          "down_1.wav",
+          "down_2.wav",
+          "down_3.wav",
+          "down_4.wav",
+          "down_5.wav"
+        ],
+        "up": [
+          "up_1.wav"
+        ],
+        "space_down": [
+          "space_down_1.wav"
+        ],
+        "space_up": [
+          "space_up_1.wav"
+        ],
+        "enter_down": [
+          "enter_down_1.wav"
+        ],
+        "enter_up": [
+          "enter_up_1.wav"
+        ],
+        "backspace_down": [
+          "backspace_down_1.wav"
+        ],
+        "backspace_up": [
+          "backspace_up_1.wav"
+        ],
+        "mouse_down": [
+          "mouse_down_1.wav"
+        ],
+        "mouse_up": [
+          "mouse_up_1.wav"
+        ]
+      }
+    },
+    {
+      "id": "redink",
+      "name": "Red Ink",
+      "emoji": "🌹",
+      "color": "#EF4444",
+      "description": {
+        "en": "Lively, rounded linear",
+        "fr": "Linéaire vif et rond"
+      },
+      "sounds": {
+        "down": [
+          "down_1.wav",
+          "down_2.wav",
+          "down_3.wav",
+          "down_4.wav",
+          "down_5.wav"
+        ],
+        "up": [
+          "up_1.wav"
+        ],
+        "space_down": [
+          "space_down_1.wav"
+        ],
+        "space_up": [
+          "space_up_1.wav"
+        ],
+        "enter_down": [
+          "enter_down_1.wav"
+        ],
+        "enter_up": [
+          "enter_up_1.wav"
+        ],
+        "backspace_down": [
+          "backspace_down_1.wav"
+        ],
+        "backspace_up": [
+          "backspace_up_1.wav"
+        ],
+        "mouse_down": [
+          "mouse_down_1.wav"
+        ],
+        "mouse_up": [
+          "mouse_up_1.wav"
+        ]
+      }
+    },
+    {
+      "id": "turquoise",
+      "name": "Tealios",
+      "emoji": "💠",
+      "color": "#14B8A6",
+      "description": {
+        "en": "Silky-smooth teal linear",
+        "fr": "Linéaire turquoise ultra fluide"
+      },
+      "sounds": {
+        "down": [
+          "down_1.wav",
+          "down_2.wav",
+          "down_3.wav",
+          "down_4.wav",
+          "down_5.wav"
+        ],
+        "up": [
+          "up_1.wav"
+        ],
+        "space_down": [
+          "space_down_1.wav"
+        ],
+        "space_up": [
+          "space_up_1.wav"
+        ],
+        "enter_down": [
+          "enter_down_1.wav"
+        ],
+        "enter_up": [
+          "enter_up_1.wav"
+        ],
+        "backspace_down": [
+          "backspace_down_1.wav"
+        ],
+        "backspace_up": [
+          "backspace_up_1.wav"
+        ],
+        "mouse_down": [
+          "mouse_down_1.wav"
+        ],
+        "mouse_up": [
+          "mouse_up_1.wav"
+        ]
+      }
+    },
+    {
+      "id": "mxblack",
+      "name": "MX Black",
+      "emoji": "⚫",
+      "color": "#52525B",
+      "description": {
+        "en": "Classic firm linear",
+        "fr": "Linéaire classique et ferme"
+      },
+      "sounds": {
+        "down": [
+          "down_1.wav",
+          "down_2.wav",
+          "down_3.wav",
+          "down_4.wav",
+          "down_5.wav"
+        ],
+        "up": [
+          "up_1.wav"
+        ],
+        "space_down": [
+          "space_down_1.wav"
+        ],
+        "space_up": [
+          "space_up_1.wav"
+        ],
+        "enter_down": [
+          "enter_down_1.wav"
+        ],
+        "enter_up": [
+          "enter_up_1.wav"
+        ],
+        "backspace_down": [
+          "backspace_down_1.wav"
+        ],
+        "backspace_up": [
+          "backspace_up_1.wav"
+        ],
+        "mouse_down": [
+          "mouse_down_1.wav"
+        ],
+        "mouse_up": [
+          "mouse_up_1.wav"
+        ]
+      }
+    },
+    {
+      "id": "mxbrown",
+      "name": "MX Brown",
+      "emoji": "🍂",
+      "color": "#A16207",
+      "description": {
+        "en": "Understated everyday tactile",
+        "fr": "Tactile discret du quotidien"
+      },
+      "sounds": {
+        "down": [
+          "down_1.wav",
+          "down_2.wav",
+          "down_3.wav",
+          "down_4.wav",
+          "down_5.wav"
+        ],
+        "up": [
+          "up_1.wav"
+        ],
+        "space_down": [
+          "space_down_1.wav"
+        ],
+        "space_up": [
+          "space_up_1.wav"
+        ],
+        "enter_down": [
+          "enter_down_1.wav"
+        ],
+        "enter_up": [
+          "enter_up_1.wav"
+        ],
+        "backspace_down": [
+          "backspace_down_1.wav"
+        ],
+        "backspace_up": [
+          "backspace_up_1.wav"
+        ],
+        "mouse_down": [
+          "mouse_down_1.wav"
+        ],
+        "mouse_up": [
+          "mouse_up_1.wav"
+        ]
+      }
+    },
+    {
+      "id": "mxblue",
+      "name": "MX Blue",
+      "emoji": "🔵",
+      "color": "#3B82F6",
+      "description": {
+        "en": "The iconic click",
+        "fr": "Le click iconique"
+      },
+      "sounds": {
+        "down": [
+          "down_1.wav",
+          "down_2.wav",
+          "down_3.wav",
+          "down_4.wav",
+          "down_5.wav"
+        ],
+        "up": [
+          "up_1.wav"
+        ],
+        "space_down": [
+          "space_down_1.wav"
+        ],
+        "space_up": [
+          "space_up_1.wav"
+        ],
+        "enter_down": [
+          "enter_down_1.wav"
+        ],
+        "enter_up": [
+          "enter_up_1.wav"
+        ],
+        "backspace_down": [
+          "backspace_down_1.wav"
+        ],
+        "backspace_up": [
+          "backspace_up_1.wav"
+        ],
+        "mouse_down": [
+          "mouse_down_1.wav"
+        ],
+        "mouse_up": [
+          "mouse_up_1.wav"
+        ]
+      }
+    },
+    {
+      "id": "boxnavy",
+      "name": "Box Navy",
+      "emoji": "⚓",
+      "color": "#1D4ED8",
+      "description": {
+        "en": "Thick, heavy click",
+        "fr": "Click épais et massif"
+      },
+      "sounds": {
+        "down": [
+          "down_1.wav",
+          "down_2.wav",
+          "down_3.wav",
+          "down_4.wav",
+          "down_5.wav"
+        ],
+        "up": [
+          "up_1.wav"
+        ],
+        "space_down": [
+          "space_down_1.wav"
+        ],
+        "space_up": [
+          "space_up_1.wav"
+        ],
+        "enter_down": [
+          "enter_down_1.wav"
+        ],
+        "enter_up": [
+          "enter_up_1.wav"
+        ],
+        "backspace_down": [
+          "backspace_down_1.wav"
+        ],
+        "backspace_up": [
+          "backspace_up_1.wav"
+        ],
+        "mouse_down": [
+          "mouse_down_1.wav"
+        ],
+        "mouse_up": [
+          "mouse_up_1.wav"
+        ]
+      }
+    },
+    {
+      "id": "bluealps",
+      "name": "Alps Blue",
+      "emoji": "🏔️",
+      "color": "#38BDF8",
+      "description": {
+        "en": "Vintage Alps click",
+        "fr": "Le click vintage Alps"
+      },
+      "sounds": {
+        "down": [
+          "down_1.wav",
+          "down_2.wav",
+          "down_3.wav",
+          "down_4.wav",
+          "down_5.wav"
+        ],
+        "up": [
+          "up_1.wav"
+        ],
+        "space_down": [
+          "space_down_1.wav"
+        ],
+        "space_up": [
+          "space_up_1.wav"
+        ],
+        "enter_down": [
+          "enter_down_1.wav"
+        ],
+        "enter_up": [
+          "enter_up_1.wav"
+        ],
+        "backspace_down": [
+          "backspace_down_1.wav"
+        ],
+        "backspace_up": [
+          "backspace_up_1.wav"
+        ],
+        "mouse_down": [
+          "mouse_down_1.wav"
+        ],
+        "mouse_up": [
+          "mouse_up_1.wav"
+        ]
+      }
+    },
+    {
+      "id": "buckling",
+      "name": "Buckling Spring",
+      "emoji": "🗿",
+      "color": "#9CA3AF",
+      "description": {
+        "en": "IBM-style buckling spring",
+        "fr": "Ressort à flambage façon IBM"
+      },
+      "sounds": {
+        "down": [
+          "down_1.wav",
+          "down_2.wav",
+          "down_3.wav",
+          "down_4.wav",
+          "down_5.wav"
+        ],
+        "up": [
+          "up_1.wav"
+        ],
+        "space_down": [
+          "space_down_1.wav"
+        ],
+        "space_up": [
+          "space_up_1.wav"
+        ],
+        "enter_down": [
+          "enter_down_1.wav"
+        ],
+        "enter_up": [
+          "enter_up_1.wav"
+        ],
+        "backspace_down": [
+          "backspace_down_1.wav"
+        ],
+        "backspace_up": [
+          "backspace_up_1.wav"
+        ],
+        "mouse_down": [
+          "mouse_down_1.wav"
+        ],
+        "mouse_up": [
+          "mouse_up_1.wav"
+        ]
+      }
+    }
+  ],
+  "common": {
+    "ding": "common/ding.wav"
+  }
+}
