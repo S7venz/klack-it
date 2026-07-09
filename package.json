@@ -30,6 +30,7 @@
   "build": {
     "appId": "com.klackit.app",
     "productName": "KlackIt",
+    "npmRebuild": false,
     "directories": {
       "output": "dist"
     },
